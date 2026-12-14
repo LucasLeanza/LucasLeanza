@@ -39,7 +39,8 @@ I'm a full-stack developer who leans toward the backend. I like understanding ho
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LucasLeanza/pokemon-type-master">
-        <img src="https://raw.githubusercontent.com/LucasLeanza/pokemon-type-master/main/docs/screenshots/dashboard-dark.png" alt="Pokémon Type Master dashboard">
+        <img src="https://raw.githubusercontent.com/LucasLeanza/pokemon-type-master/main/docs/screenshots/dashboard-dark.png" alt="Pokémon Type Master dashboard in dark mode">
+        <img src="https://raw.githubusercontent.com/LucasLeanza/pokemon-type-master/main/docs/screenshots/dashboard-light.png" alt="Pokémon Type Master dashboard in light mode">
       </a>
       <h3><a href="https://github.com/LucasLeanza/pokemon-type-master">Pokémon Type Master</a></h3>
       <p>A MERN dashboard for learning type matchups across all 1,025 Pokémon. The API computes real damage multipliers (×4, ×¼, ×0) from each Pokémon's types, and the frontend has a keyboard-friendly search and light and dark themes built on its own design system.</p>
