@@ -53,7 +53,7 @@ I'm a full-stack developer who leans toward the backend. I like understanding ho
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/LucasLeanza/Nutrigo">
-        <img src="https://raw.githubusercontent.com/LucasLeanza/Nutrigo/main/docs/screenshots/home.png" alt="Nutrigo website">
+        <img src="nutrigo-preview.png" alt="Nutrigo website">
       </a>
       <h3><a href="https://github.com/LucasLeanza/Nutrigo">Nutrigo</a></h3>
       <p>An unofficial website for a natural food franchise, with an interactive branch locator built on Leaflet, geolocation to find the nearest store, and branch figures computed live from the database.</p>
